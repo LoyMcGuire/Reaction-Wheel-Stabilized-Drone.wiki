@@ -33,7 +33,11 @@ On top of that there are several interfaces you can use to flash firmware onto a
 ![BLHeli Suite](https://github.com/LoyMcGuire/Reaction-Wheel-Stabilized-Drone/blob/master/BLHeli_Suite.jpg)
 ![kkMulticopter Flash Tool](https://github.com/LoyMcGuire/Reaction-Wheel-Stabilized-Drone/blob/master/kkMulticopter_Flash.jpg)
 
-## Time Breakdown
+##Video Demo
+
+<https://youtu.be/CNhMOqxAShY>
+
+## Time Breakdowns
 
 Soldering: 7 hours
 
